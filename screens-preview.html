@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>寮管理システム - 画面プレビュー</title>
+<style>
+  body {
+    font-family: "Hiragino Sans", "Meiryo", sans-serif;
+    background: #f0f2f5;
+    margin: 0;
+    padding: 24px;
+    color: #303133;
+  }
+  h1 {
+    text-align: center;
+    margin-bottom: 32px;
+    color: #2c3e50;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+    gap: 24px;
+    max-width: 1600px;
+    margin: 0 auto;
+  }
+  .card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    overflow: hidden;
+  }
+  .card h2 {
+    margin: 0;
+    padding: 12px 16px;
+    font-size: 15px;
+    background: #303133;
+    color: #fff;
+  }
+  .card img {
+    display: block;
+    width: 100%;
+    border-top: 1px solid #ebeef5;
+    cursor: zoom-in;
+  }
+</style>
+</head>
+<body>
+  <h1>寮管理システム - 画面一覧プレビュー</h1>
+  <div class="grid">
+    <div class="card"><h2>ログイン画面</h2><img src="ss-login.png" onclick="window.open(this.src)"></div>
+    <div class="card"><h2>寮割カレンダー</h2><img src="ss-calendar.png" onclick="window.open(this.src)"></div>
+    <div class="card"><h2>寮管理</h2><img src="ss-dormitories.png" onclick="window.open(this.src)"></div>
+    <div class="card"><h2>部屋管理</h2><img src="ss-rooms.png" onclick="window.open(this.src)"></div>
+    <div class="card"><h2>備品管理</h2><img src="ss-equipment.png" onclick="window.open(this.src)"></div>
+    <div class="card"><h2>寮基本費用管理</h2><img src="ss-costs.png" onclick="window.open(this.src)"></div>
+    <div class="card"><h2>CSVインポート</h2><img src="ss-import.png" onclick="window.open(this.src)"></div>
+    <div class="card"><h2>CSVエクスポート</h2><img src="ss-export.png" onclick="window.open(this.src)"></div>
+    <div class="card"><h2>退寮警告設定</h2><img src="ss-warning.png" onclick="window.open(this.src)"></div>
+    <div class="card"><h2>印刷プレビュー</h2><img src="ss-print.png" onclick="window.open(this.src)"></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,103 @@
+/* src/assets/main.css */
+
+:root {
+  --color-primary: #3b6cf4;
+  --color-bg: #f5f7fa;
+  --color-sidebar-bg: #1c2440;
+  --color-sidebar-text: #aab4d4;
+  --color-sidebar-active: #2f3d6e;
+  --color-sidebar-active-text: #ffffff;
+  --color-header-bg: #1c2440;
+  --color-header-text: #ffffff;
+  --color-table-header-bg: #f5f7fa;
+  --color-border: #e4e7ed;
+  --color-text-primary: #303133;
+  --color-text-secondary: #606266;
+  --color-resident-cell: #fef9c3;
+  --color-duplicate-cell: #fee2e2;
+  --color-warning-badge: #f59e0b;
+}
+
+html {
+  height: 100%;
+  /* body.style.zoom > 1 時にページ全体のスクロールバーが出ないよう遮断 */
+  overflow: hidden;
+}
+
+body {
+  height: 100%;
+  font-family: 'Hiragino Kaku Gothic ProN', 'Meiryo', 'MS PGothic', sans-serif;
+  font-size: 14px;
+  color: var(--color-text-primary);
+  background-color: var(--color-bg);
+}
+/* フォントサイズ拡縮は document.body.style.zoom で制御（Layout.vue）
+   Level 1: zoom 0.857 ≈ 12px / Level 2: 1.0 = 14px / Level 3: 1.143 ≈ 16px（標準）
+   Level 4: 1.286 ≈ 18px      / Level 5: 1.429 ≈ 20px
+   html { overflow: hidden } により標準(Level 3)以上でもページスクロールバーは出ない */
+
+#app {
+  height: 100%;
+}
+
+/* カレンダー在籍セル */
+.cell-resident {
+  background-color: var(--color-resident-cell) !important;
+  cursor: pointer;
+}
+
+/* 重複エラーセル */
+.cell-duplicate {
+  background-color: var(--color-duplicate-cell) !important;
+  cursor: pointer;
+}
+
+/* テーブル共通 */
+.el-table .el-table__cell {
+  padding: 6px 0;
+}
+
+/* テーブル内アクションボタンのサイズ統一（費用管理ボタンに合わせる） */
+.el-button.el-button--small {
+  padding: 5px 16px;
+  font-size: 13px;
+}
+
+/* スクロールバー */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* テーブルヘッダー */
+.el-table th.el-table__cell {
+  background-color: var(--color-table-header-bg) !important;
+}
+
+/* 日付・月ピッカー入力テキスト：カレンダー画面の月ラベル（16px / 600）に統一 */
+.el-date-editor .el-input__inner {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  letter-spacing: 0.02em;
+}
+
+/* 印刷スタイル */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}
